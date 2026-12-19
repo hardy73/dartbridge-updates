@@ -1,0 +1,409 @@
+# Änderungen
+
+Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Versionsnummer
+(Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
+
+## 0.48.4 (19.12.2026)
+- **Titelleiste:** Schriftzug steht jetzt in jedem Browser mittig zum Logo (in Safari saß er zu hoch bzw. zu tief), Abstand zwischen Logo und Schriftzug etwas größer.
+
+## 0.48.3 (19.12.2026)
+- **Gezeichnetes Board: Aufdruck in der Logo-Schrift** – „DARTBRIDGE“, „LIGHT“ und „DARK“ stehen jetzt in Space Grotesk. Die Schrift steckt nur mit diesen Buchstaben in der Seite (1,9 KB, kein Internet, keine zusätzliche Anfrage – auch auf dem Stick). Die Zahlen und die Displays von Dial und Waveshare bleiben unverändert.
+
+## 0.48.2 (19.12.2026)
+- **Weboberfläche: Punkt neben dem Logo entfernt** – das Logo zeigt jetzt selbst, ob die Seite mit DartBridge verbunden ist: grün = verbunden, rot = Verbindung getrennt, grau = verbindet gerade. Abstand zwischen Logo und Schriftzug enger (wie im Logo-Entwurf).
+
+## 0.48.1 (19.12.2026)
+- **Schriftzug „DartBridge“ in der Logo-Schrift** (Space Grotesk SemiBold) in der Titelleiste – als Vektorgrafik eingebettet, braucht also keine Schriftdatei und kein Internet. Zusätzlich liegt er als `static/wordmark.svg` bei. Space Grotesk steht unter der SIL Open Font License 1.1.
+
+## 0.48.0 (19.12.2026)
+- **Neues Logo** – das Monogramm „D“: Balken und Bogen, die Lücke dazwischen ist die Brücke, in der Mitte das Bull. In der Titelleiste der Weboberfläche, als Browser-Symbol (Tab, auch als SVG) und als App-Icon auf dem Handy-Startbildschirm. Stick, Dial und Waveshare zeigen es beim Start.
+- `tools/make_logo.py` erzeugt alle Logo-Bilder neu.
+
+## 0.47.11 (18.12.2026)
+- **Pulsieren: Glow wieder wie in 0.47.9** – in 0.47.10 war versehentlich auch die Kurve des Glows geändert worden. Ring und Zahlenring behalten ihre neue Kurve (lange gedämpft, kurz hell).
+
+## 0.47.10 (18.12.2026)
+- **Pulsieren einheitlich** – Ring und Zahlenring wirkten „lange an, kurz aus“, der Glow dagegen „lange gedämpft, kurz ganz hell“. Jetzt pulsieren alle wie der Glow: lange gedämpft, kurz ganz hell – gleichzeitig. Weboberfläche, Dial und Waveshare (dort auch der Rand-Ring bzw. die Leiste).
+
+## 0.47.9 (18.12.2026)
+- **Weboberfläche: Radar am Ring gleichmäßig** – der Ring wird beim Radar jetzt wie der Zahlenring aus 72 Stücken gezeichnet (vorher ein gedrehter Farbverlauf, der in manchen Browsern in ungleiche Abschnitte zerfiel).
+- **Pulsieren: Zahlenring und Glow gleichzeitig** – die Zahlen wirkten früher hell und später dunkel als der Glow. Beide folgen jetzt angepassten Kurven und wirken gleichzeitig hell und dunkel (Weboberfläche, Dial, Waveshare).
+
+## 0.47.8 (18.12.2026)
+- **Weboberfläche: Radar läuft auch über den Ring um die Zahlen** – der Außenring des Zahlenrings ist jetzt aus 72 Stücken gezeichnet und leuchtet mit dem Strahl mit (auf Dial/Waveshare war das schon so).
+- **Pulsieren erreicht die volle Helligkeit** – im hellsten Moment so hell wie beim Blinken und bleibt dort etwa ein Drittel der Zeit (vorher nur ein kurzer Augenblick). Weboberfläche, Dial und Waveshare.
+
+## 0.47.7 (18.12.2026)
+- **Weboberfläche: Radar am Zahlenring repariert** – seit 0.47.4 blinkte beim Radar der äußere Kreis und der Schein des Zahlenrings zusätzlich im Blink-Takt, während die Zahlen rotierten. Beim Radar bleibt jetzt alles ruhig an, nur der Strahl läuft (Zahlen und Glow im selben Takt).
+
+## 0.47.6 (18.12.2026)
+- **Zahlenring leuchtet wieder aus der Ringfarbe auf** (Änderung aus 0.47.5 zurückgenommen): in der „aus“-Phase stehen die Zahlen in der normalen Ringfarbe. Damit Zahlen und Glow trotzdem im selben Takt wirken, pulsiert jetzt auch der Schein um die Zahlen mit (Weboberfläche). Dial/Waveshare: beim Pulsieren blendet die Statusfarbe weich über die Ringfarbe statt die Zahlen abzudunkeln.
+
+## 0.47.5 (18.12.2026)
+- **Zahlenring + Glow wirkten gegenläufig** – in der „aus“-Phase wechselten die Zahlen auf die helle Ringfarbe (weiß), während der Glow dunkel wurde. Jetzt werden die Zahlen in der „aus“-Phase abgedunkelt (gedämpfte Statusfarbe) – Glow und Zahlen werden gleichzeitig hell und dunkel. Gilt für Weboberfläche, Dial und Waveshare.
+
+## 0.47.4 (18.12.2026)
+- **Weboberfläche: Blinken und Pulsieren laufen synchron** – Ring/Glow und Zahlenring wechseln jetzt über einen gemeinsamen Takt gleichzeitig (vorher startete jede Animation für sich und lief versetzt).
+
+## 0.47.3 (18.12.2026)
+- **Weboberfläche: Radar bei „Zahlenring + Glow“ läuft synchron** – Glow (bzw. Ring) und Zahlenring folgen jetzt demselben Takt; vorher liefen die beiden Strahlen versetzt. (Dial und Waveshare liefen schon synchron.)
+
+## 0.47.2 (18.12.2026)
+- **Weboberfläche:** Ring und Glow auf der normalen Seite waren in manchen Browsern (z. B. Safari) eiförmig statt rund. Das Board ist jetzt selbst quadratisch und der Rand ringsum gleich breit – so bleibt alles in jedem Browser kreisrund.
+
+## 0.47.1 (18.12.2026)
+- **Weboberfläche: Statusanzeige auch auf der normalen Seite** – das Board in der Mitte zeigt den Status jetzt genauso wie die Großanzeige (Ring, Glow, Zahlenring, Blinkart). Die Einstellungen sind für beide Ansichten dieselben und lassen sich in beiden ändern: 🎨 auf der normalen Seite, ⚙ in der Großanzeige. Ring und Glow wachsen mit der Board-Größe mit, damit beide Ansichten gleich aussehen.
+
+## 0.47.0 (18.12.2026)
+- **Neu: Blinkart der Statusanzeige wählbar** – Blinken (wie bisher), **Pulsieren** (weich auf und ab) oder **Radar** (ein Lichtstrahl läuft im Uhrzeigersinn herum, mit Nachleuchten). Gilt für Ring, Glow und Zahlenring:
+  - **Großanzeige:** ⚙ → Blinken.
+  - **Dial und Waveshare:** System → Blinken. Auf dem Waveshare läuft der Radar-Punkt an der Leiste von oben nach unten.
+  - Die Status-LED blinkt weiterhin wie gewohnt.
+
+## 0.46.0 (18.12.2026)
+- **Neu: Glow als Statusanzeige** – die Statusfarbe leuchtet wie eine indirekte Beleuchtung hinter dem Board und läuft nach außen weich aus (blinkt wie der Ring). Wählbar allein oder zusammen mit dem Zahlenring („Zahlenring + Glow“):
+  - **Großanzeige** (⚙ → Statusanzeige); „Stärke“ regelt die Größe des Lichts.
+  - **Dial und Waveshare** (System → Statusanzeige); das Board wird dafür etwas kleiner gezeichnet. Glow funktioniert auch mit den Original-Fotos der Bluetooth-Boards.
+
+## 0.45.10 (17.12.2026)
+- **Weboberfläche:** Das Design-Fenster (🎨) des Boards klappt nach rechts auf, sodass das Board frei bleibt. Auf schmalen Bildschirmen ohne Platz daneben öffnet es wie bisher über dem Board.
+
+## 0.45.9 (17.12.2026)
+- **Dial: Board größer, wenn der Zahlenring die Statusanzeige ist** – ohne Rand-Ring füllt das gezeichnete DartBridge-Board jetzt das ganze runde Display (Radius 119 statt 107 Pixel).
+- **Weboberfläche:** Das gezeichnete Board nutzt den Platz bis knapp an den Rand (etwa 2 % größer).
+
+## 0.45.8 (17.12.2026)
+- **Board-Assistent: Felder von einem bekannten Board übernehmen** – passen die 15 angelernten Felder zu einem vorhandenen Profil (z. B. GRANBOARD), übernimmt ein Knopf die restlichen Felder samt Knopf-Code von dort. Bisher hieß es nur „kein Muster“: GranBoard-Codes folgen der Verkabelung im Board, nicht einer Rechenformel.
+- **Profi-Mitschnitt:** Die nachgereichte Kennung beendet die Erkennung der Start-Befehle nicht mehr vorzeitig.
+
+## 0.45.7 (17.12.2026)
+- **Profi-Mitschnitt: Würfe kamen doppelt in der App an** – nachdem DartBridge die abgerissene Verbindung zum Board neu aufgebaut hatte, meldete Bluetooth jede Nachricht zusätzlich noch an die alte Verbindung. Jetzt zählt nur die aktuelle, und die alte wird sauber abgemeldet.
+
+## 0.45.6 (17.12.2026)
+- **Board-Assistent: Kennung** – schickt das Board beim Abonnieren keine Kennung, meldet DartBridge sich einmal ab und wieder an. Kommt immer noch keine, nimmt der Assistent die Kennung des Board-Modells, als das die Quelle dieses Board schon erkannt hat (z. B. GRANBOARD 132 → `GB8;102`). Im Live-Log steht, woher die Kennung stammt – oder dass keine kam.
+
+## 0.45.5 (17.12.2026)
+- **Board-Assistent: Quelle verbindet sich nicht mehr im Hintergrund** – nach der Suche hat sich die eingestellte Quelle (z. B. dasselbe GRANBOARD) wieder mit dem Board verbunden. Danach schickte das Board dem Assistenten keine Kennung mehr (falsche Board-Größe in der App). Jetzt ruht die Quelle, solange der Assistent offen ist, und startet beim Schließen wieder (spätestens nach 10 Minuten).
+- **Board-Assistent:** Bekommt er die Kennung trotzdem nicht, übernimmt er die, die die Quelle zuletzt von genau diesem Board bekommen hat.
+- **Profi-Mitschnitt:** Das echte Board erscheint im Live-Log nicht mehr als „Funkverbindung von GRANBOARD“ (es ist keine App).
+
+## 0.45.4 (17.12.2026)
+- **Profi-Mitschnitt: Kennung für die App** – verbindet sich die App, abonniert DartBridge die Kanäle des echten Boards neu, damit es seine Kennung (GRANBOARD 132: `GB8;102`) frisch schickt; schickt es nichts, reicht DartBridge die gemerkte Kennung nach. So erkennt die App die Board-Größe auch nach einem Neuverbinden.
+- **Profi-Mitschnitt: Board-Verbindung bricht ab** – DartBridge verbindet sich jetzt selbst neu (bis zu 10 Versuche) und meldet das im Mitschnitt.
+
+## 0.45.3 (17.12.2026)
+- **Board-Assistent: Kennung des Boards ging verloren** – z. B. beim GRANBOARD 132 (`GB8;102`), an der die App die Board-Größe erkennt. Weil DartBridge vor dem Abonnieren erst alle lesbaren Kanäle ausliest, kam die Kennung zu spät und wurde als „Nachricht ohne Wurf“ abgelegt. Folge: Im Profi-Mitschnitt bekam die App keine Kennung (falsche Board-Größe in GranDarts), und gespeicherte Profile hatten keine. Jetzt misst DartBridge die Kennung ab dem Abonnieren selbst und gibt sie der App beim Verbinden weiter.
+- **Board-Assistent:** Knopf heißt jetzt „Profi-Mitschnitt (optional)“ statt „Vorher: Profi-Mitschnitt“.
+
+## 0.45.2 (17.12.2026)
+- **Weboberfläche:** „Board einlernen“ heißt jetzt „Board anlernen“.
+
+## 0.45.1 (17.12.2026)
+- **Weboberfläche:** Abstand zwischen „Board suchen“ und „Neues Board anlernen“, wenn die Knöpfe untereinander stehen.
+
+## 0.45.0 (17.12.2026)
+- **Neu: Profi-Mitschnitt im Board-Assistenten (Pi/PC)** – für Boards, die nur mit ihrer eigenen App funktionieren. Nach dem Verbinden auf *🔬 Profi-Mitschnitt* tippen: DartBridge gibt sich als das Board aus, die App verbindet sich mit DartBridge, und DartBridge reicht alles zwischen App und echtem Board weiter. Der Dialog läuft live mit.
+  - DartBridge merkt sich, was das Board auf Befehle der App antwortet (Anmeldung) und welche Befehle die App beim Verbinden schickt.
+  - Als **Ausgang** beantwortet DartBridge die Befehle der App dann selbst wie das echte Board; als **Quelle** schickt DartBridge dem Board die Start-Befehle wie die App.
+  - Antwortet das Board jedes Mal anders, weist der Assistent auf eine vermutlich verschlüsselte Anmeldung hin.
+  - Während des Mitschnitts ruht das normale Bluetooth-Board und startet danach wieder.
+
+## 0.44.1 (17.12.2026)
+- **Board teilen jetzt ohne GitHub-Konto:** *Profil teilen* im Board-Assistenten schickt das Profil direkt über den DartBridge-Teilen-Dienst. Antwortet der Dienst nicht, geht es wie bisher über einen vorausgefüllten GitHub-Beitrag.
+
+## 0.44.0 (16.12.2026)
+- **Neu: Angelernte Boards mit der Community teilen** – nach dem Speichern im Board-Assistenten auf *Profil teilen* tippen (Hersteller, App und Kommentar optional). Das Profil landet im öffentlichen Repo **hardy73/dartbridge-boards**, wird automatisch geprüft und kommt nach der Freigabe mit einem Update für alle. Geteilt werden nur die Board-Daten – keine Adressen oder WLAN-Daten.
+
+## 0.43.0 (16.12.2026)
+- **Neu: Board-Assistent (Pi/PC)** – unbekannte Bluetooth-Dartboards direkt in der Weboberfläche anlernen: *Quelle → Bluetooth-Board → ✨ Neues Board anlernen*. DartBridge sucht alle Bluetooth-Geräte, verbindet sich, merkt sich Kennung und Ruhe-Nachrichten und fragt dann die Felder ab.
+  - **Schnell:** 15 Felder drücken – DartBridge erkennt das Muster (auch mit Prüfsumme) und bestätigt es mit drei Stichproben. Passt kein Muster, werden die restlichen Felder einzeln abgefragt.
+  - **Alle Felder:** 82 Felder einzeln.
+  - Erkennt, wenn die Codes zu einem schon bekannten Board passen. Danach Testmodus (Feld leuchtet auf) und Speichern als Profil – direkt nutzbar als Quelle oder als Ausgang für die Apps.
+  - Auf den Sticks folgt der Assistent später; dort ist der Knopf noch ausgeblendet.
+
+## 0.42.9 (16.12.2026)
+- **Stick (T-Dongle-S3): Logo in der Titelleiste fehlte manchmal** – der Stick ohne PSRAM liefert beim Seitenaufbau nur eine Datei gleichzeitig aus und meldete das Logo als „ausgelastet“; der erneute Versuch griff nicht, weil die Seite da noch nicht fertig geladen war. Das Logo (2,6 KB) steckt jetzt direkt in der Seite und braucht keine eigene Anfrage mehr.
+
+## 0.42.8 (16.12.2026)
+- **Weboberfläche:** Der Name des Bluetooth-Boards über dem Board (mittlerer Bereich) entfällt.
+
+## 0.42.7 (16.12.2026)
+- **Weboberfläche:** „Debug-Bericht öffnen“ wird beim Darüberfahren mit der Maus heller.
+
+## 0.42.6 (16.12.2026)
+- **Weboberfläche (Dial/Waveshare):** Auswahlfelder „Board auf dem Display“ und „Statusanzeige“ unter *System* schmaler – die Beschriftung passt in eine Zeile.
+- **Weboberfläche (Waveshare):** Hinweis bei „Display drehen“ korrigiert – ohne Drehen sitzt der USB-Stecker rechts, gedreht links.
+
+## 0.42.5 (16.12.2026)
+- **Weboberfläche:** Link „Debug-Bericht öffnen“ (System) nicht mehr blau und unterstrichen, sondern fett in der normalen Textfarbe.
+
+## 0.42.4 (16.12.2026)
+- **Dial/Waveshare:** Auswahl *System → Board auf dem Display* zeigt nur noch „Original“ bzw. „DartBridge“.
+
+## 0.42.3 (16.12.2026)
+- **Weboberfläche:** Der Autodarts-Status zeigte seit 0.41.0 nur noch „h“ (bzw. einen einzelnen Buchstaben) – eine neue Funktion hatte versehentlich denselben Namen wie die Statusanzeige. Behoben.
+- **Weboberfläche:** Hinweistext unter „Bluetooth-Board anzeigen als“ im 🎨-Menü entfernt.
+
+## 0.42.2 (16.12.2026)
+- **Weboberfläche:** „Bluetooth-Board anzeigen als“ heißt jetzt **Original** (Foto des Boards) oder **DartBridge** (das gezeichnete DartBridge-Board) – ebenso bei Dial und Waveshare unter *System → Board auf dem Display*.
+
+## 0.42.1 (16.12.2026)
+- **Gezeichnetes Board:** Aufdruck jetzt entlang des Kreises gebogen, durchgehend im Uhrzeigersinn. Die Designs heißen jetzt **Light** (hell) und **Dark** (dunkel) – auf dem Board steht zwischen den DARTBRIDGE-Schriftzügen „LIGHT“ bzw. „DARK“.
+
+## 0.42.0 (16.12.2026)
+- **Weboberfläche: DartBridge-Aufdruck auf dem gezeichneten Board** – wie bei einem echten Board steht „DARTBRIDGE“ fünfmal im schwarzen Ring zwischen Doppelring und Zahlen, dazwischen ein kleines Zielscheiben-Zeichen (Standard) bzw. „NOIR“ (Noir); unten aufrecht lesbar.
+
+## 0.41.0 (16.12.2026)
+- **Zahlenring als Statusanzeige:** statt des Rings um das Board kann der Zahlenring in der Statusfarbe leuchten (grün = bereit, gelb = Darts ziehen, blau blinkt = Quelle verbindet …; beim Blinken wechselt er zur normalen Ringfarbe). Weboberfläche: Großanzeige → ⚙ → „Statusanzeige: Ring um das Board / Zahlenring / aus“. Dial und Waveshare: *System → Statusanzeige* (gilt, wenn das gezeichnete Board zu sehen ist; der Rand-Ring bzw. die Leiste entfällt dann).
+- **Bluetooth-Board als Foto oder gezeichnet:** In der Weboberfläche über 🎨 am Board („Bluetooth-Board anzeigen als: Foto / gezeichnet“, je Browser), auf Dial und Waveshare unter *System → Board auf dem Display*.
+
+## 0.40.1 (16.12.2026)
+- **Gezeichnetes Board (Weboberfläche, Dial, Waveshare):** Zahlenring näher am Rand, Zahlen dichter am Ring und etwas fetter; jede Ziffer hängt mit einem eigenen, schmaleren Steg am Ring (bei zweistelligen Zahlen also zwei Stege).
+
+## 0.40.0 (16.12.2026)
+- **Dial und Waveshare: neues gezeichnetes Board** – gleiches Design wie in der Weboberfläche (echte Maße, dünne Drähte, Zahlenring mit Außenring und Stegen, Zahlen gedreht wie beim echten Ring). Zu sehen, wenn das Ausgangsboard kein Foto hat (z. B. Ausgang aus).
+- **Design überall gleich:** Standard (hell) ist voreingestellt. Wird in der Weboberfläche von Dial bzw. Waveshare über 🎨/⚙ „Noir“ oder eine Ringfarbe gewählt, übernimmt auch das Display des Geräts die Auswahl.
+
+## 0.39.1 (16.12.2026)
+- **Weboberfläche:** Zahlen im Zahlenring des gezeichneten Boards etwas kleiner.
+
+## 0.39.0 (16.12.2026)
+- **Weboberfläche: schöneres gezeichnetes Board** – echte Steeldart-Maße, dünne Drähte (Spinne) und ein Zahlenring im Stil eines OnePiece-Rings: dünner Außenring, die Zahlen hängen mit kleinen Stegen daran, oben/seitlich nach außen gerichtet, unten aufrecht lesbar.
+- **Design wählbar:** „Standard“ (schwarz/Sisal, rote und grüne Ringe) oder „Noir“ (schwarz/anthrazit, grauer Zahlenring). Die Farbe des Zahlenrings ist frei wählbar (11 Farben oder eine eigene). Einstellung über 🎨 oben rechts am Board bzw. ⚙ in der Großanzeige – gilt für diesen Browser.
+
+## 0.38.0 (16.12.2026)
+- **Stick/Dial/Waveshare: Updates übers WLAN robust gegen Aussetzer** – die Dateien gehen jetzt in Stücken zu 32 KB an das Gerät. Bricht die Verbindung ab, wiederholt der Browser das Stück und macht genau an der Stelle weiter, die das Gerät bestätigt hat (bis zu 60 Aussetzer, das Gerät wartet bis zu 5 Minuten). Im Update-Modus läuft das WLAN außerdem ohne Stromsparen (stabiler, schneller). Wirkt ab dem übernächsten Update – das Update auf 0.38.0 selbst läuft noch auf dem alten Weg.
+- **Notfall-Update-Seite im Programm:** Fehlt die Weboberfläche (z. B. nach einem abgebrochenen Update), zeigt das Gerät statt „Nicht gefunden“ eine eingebaute Update-Seite – neueste Version online laden oder Dateien vom Rechner wählen. Immer erreichbar unter `http://<Gerät>/notfall`. Ein USB-Kabel ist dafür nicht mehr nötig.
+
+## 0.37.0 (16.12.2026)
+- **Pi/PC: automatische Updates** – DartBridge sieht beim Start einmal auf GitHub nach, ob es eine neue Version gibt, lädt sie (mit Prüfung von Größe und Prüfsumme) und spielt sie ohne Nachfrage ein; danach startet es neu. Beim nächsten Öffnen zeigt die Weboberfläche „Neue Version installiert“ mit den Änderungen. Standardmäßig an, abschaltbar unter *System → Automatische Updates*. Klappt das Update nicht (z. B. kein Internet), läuft die bisherige Version einfach weiter.
+
+## 0.36.1 (16.12.2026)
+- **Stick/Dial: Werkseinstellungen in der Weboberfläche** – unter *System* löscht „⚠ Werkseinstellungen“ (mit doppelter Rückfrage) wirklich alles: Einstellungen, WLAN-Zugang samt Sicherung, Bluetooth-Kopplungen und zwischengespeicherte App-Icons – wie frisch aufgespielt. Danach startet das Gerät im Einrichtungsmodus mit eigenem WLAN „DartBridge-…“.
+
+## 0.36.0 (16.12.2026)
+- **Neues Gerät: Waveshare ESP32-S3-LCD-1.47** (USB-Stick mit 1,47"-Display, 8 MB PSRAM) – eigene Firmware in `esp32/firmware-wave`, auch im Online-Update. Grafische Oberfläche wie beim Dial, quer angeordnet: links das Board mit den Treffern, rechts Quelle, die drei Würfe mit Summe, Ausgang und IP; Wert fliegt durch, Summe, „Darts ziehen“. Menü als Karussell mit Board-Bildern.
+- **Bedienung mit einem Knopf (BOOT):** kurz = weiter, lang = OK (Balken unten zeigt, wann „lang“ erreicht ist), „Zurück“ als eigener Eintrag. RST ist ein Hardware-Reset und lässt sich nicht als Taste nutzen.
+- **Status:** RGB-LED plus Statusleiste am rechten Displayrand. Unter *System* lässt sich das Display um 180° drehen.
+- **Gehäuse zum Drucken** für den Waveshare-Stick: `gehaeuse/waveshare-1.47/`.
+
+## 0.35.4 (15.12.2026)
+- **Großanzeige:** Knöpfe oben rechts mit mittig sitzenden Symbolen; Einstellungen haben jetzt das Zahnrad wie auf der Hauptseite.
+
+## 0.35.3 (15.12.2026)
+- **Großanzeige:** Würfe lassen sich jetzt auch hier per Antippen simulieren – einschaltbar unter dem Zahnrad („Würfe per Antippen simulieren“, Standard aus, damit an der Scheibe nichts versehentlich an die App geht). Eingeschaltet erscheinen zusätzlich die Knöpfe „Miss“ und „Darts gezogen“.
+
+## 0.35.2 (15.12.2026)
+- **Großanzeige mit Statusring:** um die Scheibe leuchtet der Statusring mit denselben Farben wie die LED am Stick bzw. der Ring am Dial (grün = bereit, gelb = Darts ziehen, gelb blinkt = wartet auf die App, blau blinkt = Quelle verbindet, blau = DartBridge aus, rot = Fehler). Über das Zahnrad oben rechts lässt er sich ein-/ausschalten und in der Stärke einstellen – gespeichert in diesem Browser (z. B. auf dem Tablet an der Scheibe).
+
+## 0.35.1 (15.12.2026)
+- **Großanzeige:** zeigt jetzt die gezeichnete Dartscheibe statt des Fotos (die Fotos haben nur 550–800 Pixel und werden bildschirmfüllend unscharf – die gezeichnete Scheibe ist in jeder Größe scharf) und die drei Würfe der Aufnahme mit Summe: im Querformat rechts neben dem Board, im Hochformat darunter.
+
+## 0.35.0 (15.12.2026)
+- **Weboberfläche (Pi/PC, Stick, Dial): Animationen wie auf dem Dial** – das getroffene Feld blinkt, der Wert fliegt durch (Triple rot, Double grün, Bull gelb), nach drei Darts die Summe „Aufnahme …“, dann bleibt „Darts ziehen“ stehen und fliegt beim Ziehen hinaus, die Markierungen schrumpfen weg. Gezeichnet wird im Browser – das Gerät schickt nur die Live-Meldungen wie bisher.
+- **Großanzeige:** Knopf „⛶ Großanzeige“ unter dem Board zeigt nur Board und Animationen bildschirmfüllend, z. B. auf einem Tablet oder Fernseher neben der Scheibe. Direkt aufrufbar unter `…/#gross` (als Lesezeichen); schließen mit ✕ oder Esc. In der Großanzeige löst Antippen keinen Wurf aus.
+
+## 0.34.1 (15.12.2026)
+- **Weboberfläche:** Nach einem erfolgreichen Update lädt die Seite nach 3 s von selbst neu – so ist sofort die neue Weboberfläche aktiv und der Update-Hinweis verschwindet (wirkt ab dem nächsten Update, weil das Update von der bisherigen Seite aus läuft).
+
+## 0.34.0 (15.12.2026)
+- **DartBridge an/aus (Pi/PC, Stick, Dial):** Neuer Schalter oben rechts in der Titelleiste. Aus = nur die Weboberfläche läuft – keine Quelle (Autodarts / Bluetooth-Board), kein Bluetooth-Board-Ausgang, keine Tastatur, kein Webhook, keine Befehle und keine Überwachung für Autodarts. Die Titelleiste wird blau, ein Hinweis erklärt den Zustand. Die Einstellung bleibt auch nach einem Neustart erhalten.
+- **Stick/Dial:** Deaktiviert leuchten LED bzw. Statusring durchgehend blau; das Display zeigt „DartBridge aus“. Ist der Bluetooth-Board-Ausgang eingeschaltet, startet das Gerät beim Umschalten einmal neu.
+
+## 0.33.3 (15.12.2026)
+- **Stick:** Icon im Browser-Tab fehlte: Tab-Icon und Manifest bekamen beim Seitenaufbau „ausgelastet“ (Speicherbremse), und der Browser fragt sie nicht noch einmal ab. Die winzigen Dateien sind jetzt von der Bremse ausgenommen.
+
+## 0.33.2 (15.12.2026)
+- **Weboberfläche:** Knopf „Neustart“ bei Autodarts entfernt (wurde nie gebraucht – Start/Stop, Reset und die automatische Überwachung decken das ab).
+
+## 0.33.1 (15.12.2026)
+- **Weboberfläche:** Ist online eine neue Version verfügbar, erscheint in der Titelleiste neben der Versionsnummer ein „⬆ Update …“-Knopf – ein Klick öffnet direkt das Update-Fenster.
+
+## 0.33.0 (15.12.2026)
+- **Online-Update (Stick, Dial, Pi/PC):** Neue Versionen erscheinen jetzt automatisch – der Update-Knopf im Menü „System“ zeigt „Neue Version … verfügbar“, im Update-Fenster lädt „Herunterladen und einspielen“ alles von GitHub (hardy73/dartbridge-updates) und spielt es ein. Der Browser lädt die Dateien, das Gerät selbst braucht dafür kein Internet. Datei/Ordner von Hand wählen geht weiterhin.
+
+## 0.32.25 (15.12.2026)
+- **Stick/Dial:** Status-LED bzw. Statusring: Ist der Bluetooth-Board-Ausgang ausgeschaltet, leuchtet die Anzeige grün, sobald die Quelle verbunden ist (vorher blau). Tastatur und Webhook haben keinen Einfluss auf die Anzeige.
+
+## 0.32.24 (14.12.2026)
+- **Stick/Dial:** Autodarts-Task bekommt 8 statt 6 KB Stack: In einer langen Partie blieben nur noch 608 Byte frei. Ein Überlauf dort kann das Gerät abstürzen oder einfrieren lassen – möglicherweise die Ursache des Dial-Hängers vom 13.12.
+
+## 0.32.23 (13.12.2026)
+- **Stick/Dial:** Hänger-Wächter: Bleibt die Hauptschleife länger als 15 s stehen (Display friert ein, Weboberfläche reagiert nicht), notiert ein eigener Task, an welcher Stelle sie steht und welcher Task die interne Sperre hält, und startet das Gerät neu. Die Notiz steht danach im Debug-Bericht unter „Meldungen vor dem letzten Neustart“.
+
+## 0.32.22 (13.12.2026)
+- **Stick/Dial:** Befehle der App werden im Bluetooth-Task nur noch entgegengenommen und in der Hauptschleife ausgewertet (Protokoll, Antworten, Live-Anzeige). Mit Board und App gleichzeitig verbunden blieben dem Bluetooth-Task sonst nur ~1,2 KB Stack – zu knapp für ein langes Spiel.
+
+## 0.32.21 (13.12.2026)
+- **Stick/Dial:** Mehr Stack für den Sende-Task (5 statt 4 KB; der Bluetooth-Task selbst ist in der Grundkonfiguration fest auf 5 KB): Mit Board und App gleichzeitig verbunden blieben im Spiel nur noch ~1,2 bzw. ~1,6 KB frei – zu knapp, ein Überlauf hätte mitten im Spiel einen Absturz bedeutet.
+
+## 0.32.20 (13.12.2026)
+- **Stick/Dial:** Selbsttest der Weboberfläche über 127.0.0.1: Die Testverbindung an die eigene WLAN-Adresse kam zeitweise nicht zustande, obwohl der Webserver einwandfrei lief (die neue Diagnose zeigte „Verbindung NEIN, lwIP ok“) – dadurch konnte der Stick unnötig neu starten.
+
+## 0.32.19 (13.12.2026)
+- **Stick/Dial:** Diagnose, wenn die Weboberfläche nicht mehr antwortet: Im Protokoll (und nach dem Neustart im Debug-Bericht) steht, ob die Verbindung zustande kam, ob die Anfrage den Webserver erreichte, ob der Netzwerk-Kern (lwIP) und die Webserver-Tasks noch laufen, dazu Speicher und offene Verbindungen.
+- **Stick:** Protokoll im Speicher hält 28 statt 48 Meldungen (spart ~3,5 KB für die Weboberfläche).
+
+## 0.32.18 (13.12.2026)
+- **Stick/Dial:** Bluetooth-Suche: Geräte, die auf eine Scan-Antwort warten, werden nach 300 ms verworfen statt bis zum Ende der Suche (10 s) im Speicher gehalten – in Wohnungen mit vielen Bluetooth-Geräten fiel der Speicher sonst auf ~1 KB.
+- **Stick:** WLAN mit 6 statt 10 Sendepuffern – eine einzelne Übertragung der Weboberfläche belegte sonst bis zu ~25 KB.
+
+## 0.32.17 (13.12.2026)
+- **Stick:** Weboberfläche hängt nicht mehr nach Speicherengpässen beim Laden: Ohne PSRAM läuft immer nur EINE große Übertragung gleichzeitig (Seite, Bilder, Status, Protokolle – jede kostet ~15–20 KB WLAN-/TCP-Puffer); weitere bekommen kurz „ausgelastet“, und die Seite wiederholt sie von selbst.
+- **Stick/Dial:** Der Autodarts-Task (6 KB) wird erst angelegt, wenn Autodarts die Quelle ist – mit Bluetooth-Board als Quelle bleibt der Speicher frei.
+- **Stick/Dial:** Antwortet die Weboberfläche trotzdem nicht mehr, startet das Gerät schneller neu (nach ~45 s statt ~90 s).
+
+## 0.32.16 (13.12.2026)
+- **Stick/Dial:** Gespeichertes WLAN beim Start nicht erreicht (schwaches Signal, Router startet noch): Der Stick wartet jetzt 30 statt 20 s, geht dann in den Einrichtungsmodus, versucht das gespeicherte WLAN aber jede Minute weiter (solange niemand mit dem Einrichtungs-WLAN verbunden ist) und startet von selbst normal neu, sobald es klappt. Vorher blieb er im Einrichtungsmodus, als wäre das WLAN gelöscht.
+
+## 0.32.15 (13.12.2026)
+- **Stick/Dial:** WLAN-Zugang geht bei Updates nicht mehr verloren:
+  - Die Sicherung der Einstellungen im NVS konnte bei größeren Einstellungen still fehlschlagen (Textgrenze ~4000 Byte) – sie wird jetzt als Datenblock gespeichert.
+  - WLAN-Name und -Passwort werden zusätzlich einzeln gesichert und beim Start zurückgeholt, falls sie fehlen.
+  - Eine beschädigte Einstellungsdatei (z. B. nach abgebrochenem Update der Weboberfläche) wird nicht mehr durch die Standardwerte ersetzt, sondern aus der Sicherung wiederhergestellt.
+  - Gelöscht wird der WLAN-Zugang nur noch ausdrücklich: Knopf 5 s halten oder Werkseinstellungen ohne „WLAN behalten“.
+
+## 0.32.14 (13.12.2026)
+- **Stick:** Update über die Weboberfläche blieb hängen (z. B. bei 15 % der Weboberfläche): Die seit 0.32.8 sparsamen WLAN-Puffer reichten beim Hochladen nicht, wenn das Flash-Schreiben bremst und das WLAN schwach ist. Im Update- und Suchmodus (ohne Bluetooth, genug Speicher) startet das WLAN jetzt wieder mit den vollen Puffern.
+
+## 0.32.13 (13.12.2026)
+- **Board-Bilder gerade ausgerichtet:** Die Fotos waren leicht verdreht (VDarts 2,5°, DartsBeat 2,1°, SDB 1°, die übrigen unter 0,5°) – die 20 stand nicht senkrecht. Die Bilder selbst sind jetzt gerade gedreht; die Trefferanzeige auf Weboberfläche und Dial passt weiterhin genau.
+
+## 0.32.12 (13.12.2026)
+- **Stick/Dial:** Board-Namen für die Bluetooth-Suche werden beim Start gezielt nur aus dem Namensfeld der Profile gelesen statt die ganzen Profile zu laden – das kostete kurz nach dem Start ~15 KB und traf mit den ersten Abfragen einer schon offenen Weboberfläche zusammen.
+
+## 0.32.11 (13.12.2026)
+- **Stick:** Bluetooth-Suche und Weboberfläche kommen sich nicht mehr in die Quere: Die Board-Namen werden schon beim Start geladen (nicht mehr zu Beginn jeder Suche), die Suche wartet, bis die Seite fertig geladen ist, und während der Suche liefert der Stick keine Dateien aus (die Seite lädt sie danach von selbst nach). Beides gleichzeitig hatte den Speicher geleert.
+
+## 0.32.10 (13.12.2026)
+- **Stick/Dial:** Bluetooth-Board-Suche: Die Namensprüfung las bisher für jedes Gerät in Reichweite die Profil-Dateien und wertete sie aus – im Bluetooth-Task, der dafür kaum Stack hat. Der Speicher fiel dabei bis auf ~130 Byte. Jetzt werden die Namensanfänge einmal vor der Suche geladen und im Rückruf nur noch verglichen.
+- **Stick/Dial:** Suche und Verbindungsaufbau zum Bluetooth-Board belegen nur noch ~30–40 % der Funkzeit statt fast 100 % – WLAN und Weboberfläche bleiben dabei bedienbar.
+
+## 0.32.9 (13.12.2026)
+- **Stick/Dial:** Bluetooth-Board-Suche speicherschonend: Bisher hat die Suche 10 s lang alle Bluetooth-Geräte in Reichweite gesammelt (Handys, TVs, Uhren … – schnell 10–20 KB), was den Speicher bis auf wenige hundert Byte leerte und die Weboberfläche abstürzen ließ. Jetzt werden nur passende Dart-Boards (höchstens 8) kompakt gemerkt.
+
+## 0.32.8 (13.12.2026)
+- **Stick:** WLAN startet ohne PSRAM mit begrenzten Puffern (je 10 statt 32 Sende-/Empfangspuffer, keine gebündelten Sendepakete). Die Diagnose zeigte, dass jede Übertragung – Seite wie Statusabfrage – sonst rund 25–30 KB WLAN-Puffer belegte. Welche Einstellung aktiv ist, steht beim Start im Protokoll.
+- **Stick/Dial:** Selbsttest der Weboberfläche korrigiert: Er hielt einen nur ausgelasteten Webserver für tot (seine Testverbindung wurde von der Speicherbremse abgewiesen) und startete das Gerät unnötig nach ~90 s neu. Jetzt wird der Test nie abgewiesen, gilt jede beantwortete Browser-Anfrage als Lebenszeichen, und erst nach 3 bzw. 6 Fehlversuchen (45 s / 90 s ohne jede Antwort) wird neu gestartet.
+- **Weboberfläche:** Das Board-Bild beim Bluetooth-Eingang erscheint erst, wenn das Board verbunden und das Bild fertig geladen ist – kein Platzhalter, kein falsches Bild mehr.
+
+## 0.32.7 (13.12.2026)
+- **Stick:** Speicher beim Laden der Weboberfläche deutlich entlastet (die Diagnose zeigte: schon eine einzige Datei-Übertragung belegte rund 25 KB):
+  - Dateien werden mit kleinem Lesepuffer (512 statt 4096 Byte) ausgeliefert und ohne PSRAM nur eine zur Zeit; Bilder lädt die Seite bei „ausgelastet“ von selbst nach.
+  - Der Bluetooth-Eingang (Task und Empfangspuffer, ~8 KB) wird erst angelegt, wenn wirklich ein Bluetooth-Board die Quelle ist – mit Autodarts als Quelle bleibt der Speicher frei.
+
+## 0.32.6 (13.12.2026)
+- **Stick:** Absturz beim (Neu-)Laden der Weboberfläche behoben: Browser öffnen beim Laden bis zu 6 Verbindungen gleichzeitig, jede kostet Speicher, schon bevor die Anfrage gelesen ist. Ohne PSRAM nimmt DartBridge jetzt höchstens 4 Verbindungen gleichzeitig an und bei knappem Speicher gar keine neuen – der Browser versucht es dann erneut.
+- **Stick/Dial:** Die Speicher-Diagnose zeigt zusätzlich die offenen und abgewiesenen Verbindungen.
+
+## 0.32.5 (13.12.2026)
+- **Stick/Dial:** Speicher-Diagnose: Fällt der freie Speicher auf einen neuen Tiefstand unter 8 KB, steht im Protokoll (und nach einem Neustart im Debug-Bericht), welche Anfragen, Live-Verbindungen und Hilfs-Tasks in dem Moment liefen.
+
+## 0.32.4 (13.12.2026)
+- **Stick:** Mehrfaches „Neu laden“ der Weboberfläche ließ den Speicher leerlaufen und den Webserver hängen:
+  - Live-Verbindungen der Seite puffern höchstens 6 statt 32 Meldungen; alte Seiten nach „Neu laden“ werden bei knappem Speicher sofort getrennt.
+  - Notbremse: Wird der Speicher fast leer, trennt DartBridge die Live-Verbindungen (die Seiten verbinden sich von selbst wieder).
+  - Bei knappem Speicher wird nur noch 1 Datei gleichzeitig ausgeliefert; die Startseite zeigt dann „ausgelastet“ und lädt nach 2 s von selbst neu.
+- **Stick/Dial:** Selbsttest alle 15 s: Antwortet die Weboberfläche nicht, wird zuerst nur der Webserver neu gestartet (Bluetooth und Autodarts laufen weiter), erst wenn das nicht hilft das ganze Gerät.
+
+## 0.32.3 (13.12.2026)
+- **Stick/Dial:** Autodarts-Rechner aus: DartBridge prüft erst mit einem kurzen, sparsamen Test, ob am Port 3180 etwas antwortet. Nur dann werden WebSocket und Abfrage aufgebaut; sonst wird nur alle 10 s der Port geprüft (nie, während die Weboberfläche lädt). Dadurch bleibt genug Speicher für die Weboberfläche.
+- **Stick:** Weboberfläche lädt höchstens 2 Dateien gleichzeitig (vorher 3), damit der Speicher beim Seitenaufbau nicht mehr leerläuft.
+
+## 0.32.2 (13.12.2026)
+- **Stick:** Weboberfläche blieb hängen, wenn der Autodarts-Rechner beim Start aus war: Ist Autodarts nicht erreichbar, versucht DartBridge es nach drei Fehlversuchen nur noch alle 10 s und nie, während die Weboberfläche gerade lädt – so reicht der Speicher für beides.
+- **Stick/Dial:** Selbsttest der Weboberfläche: Antwortet sie dreimal in Folge (je 30 s Abstand) nicht, startet das Gerät geordnet neu und vermerkt das im Protokoll.
+
+## 0.32.1 (13.12.2026)
+- **Stick:** Absturz behoben, wenn sich die App verbindet: Der Autodarts-Reset verschickt seine Meldungen jetzt aus dem Befehls-Task (genug Stack) statt aus der Hauptschleife; die Hauptschleife hat 8 statt 6 KB Stack.
+- **Stick/Dial:** Speichernutzung richtet sich nach der Hardware: Mit PSRAM (wird bei jedem Start erkannt) kommen große Puffer dorthin und der Speicherschutz ist großzügiger, ohne PSRAM bleibt der Sparmodus.
+- **Stick/Dial:** Neue Hardware-Übersicht im Menü „System“: Gerät, Display, Chip, Flash, PSRAM, Speichernutzung, RAM, Programm- und Dateisystem-Belegung, WLAN, MAC, Temperatur, Laufzeit.
+
+## 0.32.0 (13.12.2026)
+- **Stick:** Firmware heißt jetzt „stick“ statt „esp32“: Ordner `esp32/firmware-stick`, Dateien `dartbridge-stick-….bin`, Version mit Zusatz „-stick“.
+- **Dial:** Dateien heißen `dartbridge-dial-….bin` (Ordner `esp32/firmware-dial`).
+- **Alle:** Das Update-Fenster nimmt die neuen und die alten Dateinamen; „-esp32“ und „-stick“ gelten als dasselbe Gerät.
+
+## 0.31.18 (13.12.2026)
+- **Dial:** In den Schildern für Quelle und Ausgang hat der Text wieder Abstand zum Statuspunkt; „GRANBOARD 132“ steht vollständig darin.
+
+## 0.31.17 (13.12.2026)
+- **Dial:** Statusring-Breite einstellbar (Menü „System“, 2–14 px). Das Board wird bei breiterem Ring automatisch kleiner, der Abstand zum Ring bleibt gleich.
+- **Dial:** Texte ragen nicht mehr in den Ring: Quelle/Ausgang, Menü und WLAN-Einrichtung richten sich nach dem Ring, zu lange Texte werden kleiner geschrieben oder gekürzt.
+- **Dial:** Beim Firmware-Update gibt es keinen Statusring (der Balken zeigt den Fortschritt); Update-, Such- und Countdown-Anzeige passen in den Ring.
+
+## 0.31.16 (13.12.2026)
+- **Dial:** Der LED-Regler im Menü „System“ heißt beim Dial „Drehknopf-Empfindlichkeit“ und stellt ein, wie weit man pro Schritt drehen muss (100 % = sehr empfindlich). Der Statusring hat volle Farbe und folgt der Display-Helligkeit; der Schalter heißt „Statusring“.
+
+## 0.31.15 (13.12.2026)
+- **Dial:** Speicher ab 256 Byte kommt aus dem PSRAM (8 MB) – das interne RAM bleibt für WLAN, Bluetooth und Stacks frei. Die Weboberfläche meldet nach dem Start nicht mehr „ausgelastet“.
+
+## 0.31.14 (12.12.2026)
+- **Dial:** Mehr Stack für die Hauptschleife (die runde Oberfläche lädt Bilder und die Profilliste), Zeichenpuffer wieder im PSRAM – nur im Update-Modus im internen RAM. Behebt die Startschleife nach dem Verbinden mit Autodarts.
+- **Stick/Dial:** Im abgesicherten Modus (mehrere Abstürze in Folge) bleibt auch Autodarts aus – das Gerät bleibt erreichbar, der Debug-Bericht zeigt den Absturz.
+
+## 0.31.13 (12.12.2026)
+- **Dial:** Update hängt nicht mehr beim Schreiben der Weboberfläche: Die Update-Anzeige liegt im internen Speicher statt im PSRAM, der Drehknopf-Interrupt greift während des Flash-Schreibens nicht mehr auf den Programmspeicher zu.
+
+## 0.31.12 (12.12.2026)
+- **Stick/Dial:** Debug-Bericht unter `http://<IP>/api/debug` (auch im Menü „System“): Version, Start-Grund, Speicher, Verbindungen, Tasks, der ungekürzte Absturz-Bericht, die Meldungen vor dem letzten Neustart und das Protokoll – als eine Textdatei.
+
+## 0.31.11 (12.12.2026)
+- **Stick/Dial:** Absturz behoben, wenn sich die App verbindet und Autodarts zurückgesetzt wird (lief im Bluetooth-Task mit zu wenig Speicher, jetzt in der Hauptschleife).
+
+## 0.31.10 (12.12.2026)
+- **Alle:** Verbindet sich die App, setzt DartBridge Autodarts einmal zurück und leert die eigene Aufnahme. So zählen App, Autodarts und DartBridge ab dem ersten Wurf gleich (vorher kam „Darts ziehen“ im ersten Spiel teils schon nach zwei Darts).
+- **Dial:** Das Update-Fenster nennt den richtigen Ordner „esp32/firmware-dial“.
+
+## 0.31.9 (12.12.2026)
+- **Dial:** GRANBOARD 132 (Standardprofil) wird jetzt als Foto angezeigt – im Spielfeld und im Auswahlmenü.
+- **Dial:** Menü deutlich flüssiger: Vorschaubilder werden einmal vorbereitet statt bei jedem Bild neu aus dem JPEG dekodiert, die Profilliste wird nicht mehr bei jedem Bild gelesen.
+
+## 0.31.8 (12.12.2026)
+- **Dial:** Meldungen, Suchseite, Update-Fenster und Display sagen jetzt „Dial“ statt „Stick“.
+
+## 0.31.7 (12.12.2026)
+- **Dial:** Neue runde Oberfläche: Spielfeld ist das Foto des Ausgangsboards (rund ausgeschnitten), Treffer als Markierungen 1–3, das getroffene Feld blinkt auf, der Wert fliegt durch – nach dem 3. Dart auch die Summe der Aufnahme.
+- **Dial:** „Darts ziehen“ fliegt heran, bleibt stehen bis gezogen wird und fliegt dann weiter.
+- **Dial:** Quelle und Ausgang per Grafik wählen (Karussell mit Board-Fotos). Quelle, Ausgang und IP-Adresse erscheinen nach dem Start und nach einer Änderung bis zum ersten Wurf.
+- **Dial:** WLAN-Einrichtung mit QR-Code zum Abscannen.
+- **Stick/Dial:** Statusring bzw. LED leuchtet beim Darts ziehen gelb – grün erst, wenn Autodarts wieder bereit für Würfe ist.
+
+## 0.31.6 (12.12.2026)
+- **Dial:** Neue Version für den OpenNextion Dial (ONX2424G013, rundes 1,28"-Display mit Drehknopf, 8 MB PSRAM). Dateien in `esp32/firmware-dial`.
+- **Dial:** Bedienung: drehen = weiter/zurück, drücken = auswählen/OK, länger drücken = zurück, 5 s halten = WLAN zurücksetzen. Statt der LED zeigt ein Farbring am Displayrand den Status.
+- **Alle:** Das Update-Fenster warnt, wenn die Firmware für ein anderes Gerät gedacht ist (Stick ↔ Dial).
+
+## 0.31.5 (11.12.2026)
+- **Pi/PC:** Die regelmäßige Abfrage der Weboberfläche (alle 2 s) liefert nur noch den kleinen Status statt jedes Mal ~7 KB.
+- **Pi/PC:** Diese Abfragen erscheinen nicht mehr im System-Protokoll (journalctl) – wichtige Meldungen gehen nicht mehr unter.
+
+## 0.31.4 (11.12.2026)
+- **Stick:** Mehrfaches schnelles Neuladen der Webseite bringt den Stick nicht mehr zum Absturz: Gleichzeitige Anfragen werden je nach freiem Speicher begrenzt, überzählige bekommen kurz „ausgelastet“ und die Seite versucht es erneut.
+- **Alle:** Kleines Logo für die Titelzeile – die Seite lädt dadurch weniger.
+
+## 0.31.3 (11.12.2026)
+- **Pi/PC:** Knopf „Autodarts-Manager“: Läuft Autodarts auf demselben Rechner (localhost), öffnet er die Adresse, unter der die Webseite aufgerufen wurde – so klappt es auch vom Handy aus.
+
+## 0.31.2 (11.12.2026)
+- **Alle:** Neuer Knopf „Autodarts-Manager“ bei der Quelle Autodarts – öffnet die Oberfläche des Autodarts-Rechners (Port 3180).
+
+## 0.31.1 (11.12.2026)
+- **Stick:** Web-Icons wieder in voller Auflösung (Logo, Handy-Startbildschirm, Browser-Tab).
+
+## 0.31.0 (11.12.2026)
+- **Pi/PC:** Update über die Weboberfläche mit einer Datei: einfach die DartBridge-ZIP wählen. Einstellungen, eigene Profile und App-Icons bleiben, das alte Programm wird vorher gesichert.
+- **Alle:** Eine gemeinsame Versionsnummer für Pi und Stick.
+- **Alle:** Das Update-Fenster zeigt die Änderungen gegenüber der installierten Version.
+- **Alle:** Das Menü oben rechts heißt überall „System“.
+- **Stick:** Eigener Update-Modus – Bluetooth und Autodarts sind während des Updates aus. Das Display zeigt Teil, Balken, Prozent und KB, die LED leuchtet orange (rot bei Fehler).
+- **Stick:** Die Update-Anzeige auf dem Display flackert nicht mehr.
+- **Stick:** Fehler behoben, durch den der Stick mitten im Update neu starten konnte.
+- **Stick:** Die Weboberfläche wird nicht mehr im Browser zwischengespeichert – nach einem Update ist sofort die neue Seite da.
+
+## 0.30 (09.12.2026)
+- **Stick:** Erste Version für den LILYGO T-Dongle-S3: Display, Bedienung mit einem Knopf (kurz/lang), Status-LED, WLAN-Einrichtung mit Captive Portal.
+- **Stick:** Autodarts-Suche auf Knopfdruck, Bluetooth-Board als Standard-Quelle.
+- **Stick:** Firmware-Update über die Weboberfläche (Programm, Weboberfläche oder alles), Versionsanzeige „installiert → neu“.
+- **Stick:** Absturzberichte, abgesicherter Modus nach wiederholten Abstürzen, viele Speicher-Verbesserungen.
+- **Alle:** Helligkeit von Display und LED in der Weboberfläche einstellbar.
