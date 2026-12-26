@@ -1,0 +1,66 @@
+{
+  "version": "0.57.3",
+  "date": "26.12.2026",
+  "changelog": "CHANGELOG.md",
+  "stick": {
+    "firmware": "stick/dartbridge-stick-firmware.bin",
+    "firmware_size": 2079088,
+    "firmware_sha256": "c6022193591f57c392e4e4c824cfc3130549c4af950ba58df1d1abda481ef7f9",
+    "littlefs": "stick/dartbridge-stick-littlefs.bin",
+    "littlefs_size": 10354688,
+    "littlefs_sha256": "e9605da6f7bfa94e875565cd24608d019984fcb31053ea486952fd7269903afe",
+    "boot": {
+      "bootloader": {
+        "file": "stick/boot/bootloader.bin",
+        "address": 0,
+        "size": 20000,
+        "sha256": "f3a3b23b66f05a3ed40028db71203beb9aab9d85d72ba9190fd241b888af64ba"
+      },
+      "partitions": {
+        "file": "stick/boot/partitions.bin",
+        "address": 32768,
+        "size": 3072,
+        "sha256": "9449a7020364b6a821261c8962f7683850809e13a8cd6c31dde7fe53308126b5"
+      },
+      "boot_app0": {
+        "file": "stick/boot/boot_app0.bin",
+        "address": 57344,
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    }
+  },
+  "dial": {
+    "firmware": "dial/dartbridge-dial-firmware.bin",
+    "firmware_size": 2080752,
+    "firmware_sha256": "7faa68f17481d3c9bf2d162250c67dd49475a6edac3234940d25f4e892d0ae4f",
+    "littlefs": "dial/dartbridge-dial-littlefs.bin",
+    "littlefs_size": 10354688,
+    "littlefs_sha256": "c8bbd48ad015643ceb2b81d0bf91fac62b4a26b618579f37ec49483dcd046f41",
+    "boot": {
+      "bootloader": {
+        "file": "dial/boot/bootloader.bin",
+        "address": 0,
+        "size": 20000,
+        "sha256": "f3a3b23b66f05a3ed40028db71203beb9aab9d85d72ba9190fd241b888af64ba"
+      },
+      "partitions": {
+        "file": "dial/boot/partitions.bin",
+        "address": 32768,
+        "size": 3072,
+        "sha256": "9449a7020364b6a821261c8962f7683850809e13a8cd6c31dde7fe53308126b5"
+      },
+      "boot_app0": {
+        "file": "dial/boot/boot_app0.bin",
+        "address": 57344,
+        "size": 8192,
+        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+      }
+    }
+  },
+  "pc": {
+    "zip": "pc/dartbridge-0.57.3.zip",
+    "zip_size": 1588768,
+    "zip_sha256": "ebb98eedbe71ef37326032d17ca41361d869b7567ca465e7f6443d6eda694e43"
+  }
+}
