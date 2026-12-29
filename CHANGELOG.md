@@ -2,99 +2,155 @@
 
 Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Versionsnummer
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
+Nach jedem Eintrag steht seine englische Fassung in einer eigenen Zeile: `<!-- en: … -->`.
+
+## 0.58.2 (30.12.2026)
+- **Die Neuigkeiten gibt es jetzt auch ganz auf Englisch.** Bisher mischte die englische Oberfläche dort beide Sprachen. Übersetzt sind alle Einträge ab Version 0.54.0, ältere stehen vollständig auf Deutsch da.
+<!-- en: **The list of changes is now fully available in English.** Until now the English interface mixed both languages there. All entries from version 0.54.0 on are translated, older ones appear completely in German. -->
+- Links in den Neuigkeiten kannst du jetzt anklicken.
+<!-- en: Links in the list of changes can now be clicked. -->
 
 ## 0.58.1 (29.12.2026)
 - **Board-Design: Die Verbindungen zwischen Zahlen und Ring sitzen jetzt genau auf dem Strich der Ziffer.** Bisher lagen sie vor allem bei 1, 4 und 7 daneben, je nach Schrift auch bei anderen. Das gilt für alle Schriften, auch fett, kursiv und als Umriss, und auch für Dial und Stick.
+<!-- en: **Board design: the lines between the numbers and the ring now sit exactly on the stroke of the digit.** Until now they were off, mainly at 1, 4 and 7, and with some fonts at other numbers too. This applies to all fonts, including bold, italic and outline, and also to the Dial and Stick. -->
 - Hast du den Stil in Stylus installiert, aktualisiere ihn einmal im Feld 🎨, damit auch Autodarts die neuen Verbindungen zeigt.
+<!-- en: If you have installed the style in Stylus, update it once in the 🎨 panel so that Autodarts shows the new lines too. -->
 
 ## 0.58.0 (29.12.2026)
 - **PC mit Linux: Das Board gibt es jetzt auch für Android-Apps auf demselben Rechner, ganz ohne Bluetooth-Adapter.** Startest du eine Darts-App mit [DartDeck](https://github.com/hardy73/dartdeck), meldet sich DartBridge dort von selbst als passendes Board an. Danach gilt wieder deine normale Einstellung. Dein echter Bluetooth-Adapter bleibt dabei frei.
+<!-- en: **PC with Linux: the board is now also available to Android apps on the same computer, with no Bluetooth adapter at all.** When you start a darts app with [DartDeck](https://github.com/hardy73/dartdeck), DartBridge announces itself there as the matching board. Afterwards your normal setting applies again. Your real Bluetooth adapter stays free. -->
 
 ## 0.57.3 (26.12.2026)
 - **Die Anleitung öffnest du jetzt direkt in der Titelleiste** (Buchsymbol neben System). Der Knopf im System-Menü entfällt dafür.
+<!-- en: **You now open the manual right from the title bar** (book icon next to System). The button in the System menu is gone. -->
 
 ## 0.57.2 (26.12.2026)
 - Board-Designer im eigenen Fenster: Unter den Stilen steht jetzt, wie viele der 12 Plätze für eigene Stile belegt sind.
+<!-- en: Board designer in its own window: below the styles you now see how many of the 12 slots for your own styles are in use. -->
 
 ## 0.57.1 (26.12.2026)
 - **Board-Design: Neuer Knopf „Stil in Stylus aktualisieren“.** Er erscheint nach einer Änderung, wenn du den Stil in diesem Browser schon installiert hast.
+<!-- en: **Board design: new button “Update style in Stylus”.** It appears after a change if you have already installed the style in this browser. -->
 - **PC-Version: Änderungen live in Autodarts.** Läuft dein Browser auf demselben Rechner wie DartBridge, öffnet sich der Stil so, dass Stylus die „Echtzeitaktualisierung“ anbietet. Einmal anhaken und den Tab offen lassen. DartBridge zeigt an, wenn die Live-Verbindung steht.
+<!-- en: **PC version: changes live in Autodarts.** If your browser runs on the same computer as DartBridge, the style opens in a way that lets Stylus offer “Live reload”. Tick it once and keep the tab open. DartBridge shows when the live connection is active. -->
 
 ## 0.57.0 (26.12.2026)
 - **Eigene Board-Stile speichern:** Bis zu 12 eigene Stile stehen mit Vorschaubild oben im Feld 🎨. Du kannst sie umbenennen, kopieren und löschen. Auch die Vorlagen lassen sich löschen, bis auf Light und Dark, und mit einem Klick alle wiederherstellen.
+<!-- en: **Save your own board styles:** up to 12 styles of your own appear with a preview at the top of the 🎨 panel. You can rename, copy and delete them. The templates can be deleted too, except Light and Dark, and all restored with one click. -->
 - **Board-Designer im eigenen Fenster:** Der Knopf „Neues Fenster“ öffnet ihn mit großem Board. Änderungen erscheinen gleich auch auf der Hauptseite.
+<!-- en: **Board designer in its own window:** the “New window” button opens it with a large board. Changes also appear on the main page right away. -->
 - **Dial und Stick: „Stil installieren“ funktioniert jetzt.** Das Gerät hat den Stil für Stylus bisher mit „HTTP 400“ abgelehnt.
+<!-- en: **Dial and Stick: “Install style” now works.** Until now the device rejected the style for Stylus with “HTTP 400”. -->
 
 ## 0.56.1 (26.12.2026)
 - **Board-Design: Jeder Text hat jetzt seine eigene Schrift** mit fett, kursiv und Umriss, zum Aufklappen direkt beim Text. Die Schrift der Zahlen stellst du unter Zahlenring ein, ebenfalls mit fett, kursiv und Umriss.
+<!-- en: **Board design: every text now has its own font** with bold, italic and outline, in a section you open right next to the text. You set the font of the numbers under Number ring, also with bold, italic and outline. -->
 - **„Stil installieren“ klappt jetzt auch auf langsameren Geräten**, zum Beispiel am Handy. Bisher konnte dort die Meldung „Der Stil konnte nicht gespeichert werden“ erscheinen. Geht doch etwas schief, steht jetzt der Grund dabei.
+<!-- en: **“Install style” now also works on slower devices**, for example on a phone. Until now the message “The style could not be saved” could appear there. If something does go wrong, the reason is now shown. -->
 
 ## 0.56.0 (26.12.2026)
 - **Eigenes Board-Design:** Der Knopf 🎨 am Board hat jetzt neun Vorlagen (Light, Dark, Dark Gold, Ocean, Royal, Neon, Retro, Pink und Lime). Dazu kannst du die Farben der Felder einzeln ändern und den Zahlen eine andere Farbe geben als dem äußeren Ring.
+<!-- en: **Your own board design:** the 🎨 button on the board now has nine templates (Light, Dark, Dark Gold, Ocean, Royal, Neon, Retro, Pink and Lime). You can also change the colors of the segments one by one and give the numbers a different color from the outer ring. -->
 - **Eigene Texte und Logos auf dem Board:** Beide Plätze im schwarzen Ring zeigen wahlweise Text oder Logo, mit sechs Schriften, fett, kursiv oder als Umriss. Logos importierst du als PNG, JPG, WebP oder SVG und bearbeitest sie in einem kleinen Editor: Hintergrund entfernen, zuschneiden, radieren und drehen.
+<!-- en: **Your own texts and logos on the board:** both places in the black ring show either text or a logo, with six fonts, bold, italic or as an outline. You import logos as PNG, JPG, WebP or SVG and edit them in a small editor: remove the background, crop, erase and rotate. -->
 - **In Autodarts verwenden:** Dein Design gibt es auch als Stil für die Browser-Erweiterung Stylus. Der Link zur Erweiterung passt zu deinem Browser, und den Stil installierst du mit einem Klick. In Stylus sind alle Werte einstellbar.
+<!-- en: **Use it in Autodarts:** your design is also available as a style for the Stylus browser extension. The link to the extension matches your browser, and you install the style with one click. All values can be adjusted in Stylus. -->
 - Das Design gilt jetzt für alle Geräte statt nur für einen Browser. Dial und Stick übernehmen die Farben, aber keine Texte, Logos und Schriftarten.
+<!-- en: The design now applies to all devices instead of just one browser. The Dial and Stick use the colors, but no texts, logos or fonts. -->
 - Die Zahlen auf dem Board in der Weboberfläche haben jetzt in jedem Browser dieselbe Schrift.
+<!-- en: The numbers on the board in the web interface now have the same font in every browser. -->
 
 ## 0.55.0 (26.12.2026)
 - **Dial und Stick: Der Knopf ist jetzt frei belegbar.** Unter System → Knopf-Belegung stellst du ein, was Einfach-, Doppel- und Dreifachklick und Halten auf der Startseite machen, getrennt für Autodarts und Bluetooth-Board. Neu ab Werk: Doppelklick = Autodarts Reset bzw. Miss eintragen, Dreifachklick = Autodarts kalibrieren.
+<!-- en: **Dial and Stick: you can now choose what the button does.** Under System → Button functions you set what a single, double and triple click and holding do on the start page, separately for Autodarts and Bluetooth board. New defaults: double click = Autodarts reset or add a miss, triple click = calibrate Autodarts. -->
 - **Stick: Halten (0,6 s) meldet auf der Startseite jetzt „Darts gezogen“** bzw. den Spielerwechsel. Das Menü öffnest du wie bisher mit einem kurzen Druck.
+<!-- en: **Stick: holding (0.6 s) on the start page now reports “Darts removed”** or the next player. You still open the menu with a short press. -->
 - Weitere Aktionen zur Auswahl: Autodarts Start/Stop, Board neu verbinden, IP-Adresse anzeigen, Display aus/an, DartBridge aus/an. Beim Dial kann Drehen die Helligkeit ändern.
+<!-- en: More actions to choose from: Autodarts start/stop, reconnect the board, show the IP address, display off/on, DartBridge off/on. On the Dial, turning can change the brightness. -->
 - Kalibrieren per Knopf geht nur, wenn keine Darts mehr im Board stecken.
+<!-- en: Calibrating with the button only works when there are no darts left in the board. -->
 - Weil das Gerät auf einen möglichen zweiten Klick wartet, reagiert der Einfachklick etwa 0,3 Sekunden später. Wer das nicht möchte, stellt Doppel- und Dreifachklick auf „nichts“.
+<!-- en: Because the device waits for a possible second click, a single click reacts about 0.3 seconds later. If you don't want that, set double and triple click to “nothing”. -->
 
 ## 0.54.12 (25.12.2026)
 - **Dial: Beim Drücken siehst du jetzt, wann du loslassen kannst.** Die gewählte Statusanzeige (Ring, Zahlenring, Glow oder Zahlenring + Glow) läuft blau hoch und wird grün, sobald lange genug gedrückt ist. Im Menü läuft ein Ring am Rand hoch.
+<!-- en: **Dial: when you press, you now see when you can let go.** The chosen status display (ring, number ring, glow or number ring + glow) fills up in blue and turns green once you have pressed long enough. In the menu, a ring fills up along the edge. -->
 
 ## 0.54.11 (25.12.2026)
 - Weboberfläche: Bei der Auswahl steht jetzt klar dabei, welche Bluetooth-Boards noch nicht mit einem echten Board getestet sind.
+<!-- en: Web interface: the selection now clearly shows which Bluetooth boards have not been tested with a real board yet. -->
 - Paket aufgeräumt: interne Notizen und Entwickler-Werkzeuge entfernt.
+<!-- en: Package cleaned up: internal notes and developer tools removed. -->
 
 ## 0.54.10 (25.12.2026)
 - **Weboberfläche: Unter System gibt es jetzt „Anleitung öffnen“** – die komplette Anleitung im Internet, auf Deutsch oder Englisch.
+<!-- en: **Web interface: System now has “Open manual”** – the complete manual on the internet, in German or English. -->
 - Weboberfläche: fehlende englische Übersetzungen ergänzt.
+<!-- en: Web interface: missing English translations added. -->
 - Weboberfläche: Hinweis unter System, dass DartBridge ein unabhängiges Projekt ist und die Bedingungen der jeweiligen Apps weiter gelten.
+<!-- en: Web interface: note under System that DartBridge is an independent project and that the terms of the respective apps still apply. -->
 
 ## 0.54.9 (24.12.2026)
 - **Weboberfläche: Die fliegende Schrift ist jetzt auch bei „Glow“ und „Zahlenring + Glow“ zu sehen.** Sie lief dort bisher hinter dem Board.
+<!-- en: **Web interface: the flying text is now also visible with “Glow” and “Number ring + glow”.** Until now it ran behind the board there. -->
 
 ## 0.54.8 (24.12.2026)
 - **Weboberfläche: Die durchfliegende Schrift hat jetzt eine schwarze Kontur** wie auf dem Dial, dazu einen kräftigeren Schatten – auf der Hauptseite und in der Großanzeige.
+<!-- en: **Web interface: the text flying through now has a black outline** like on the Dial, plus a stronger shadow – on the main page and in the big view. -->
 
 ## 0.54.7 (24.12.2026)
 - **Weboberfläche: Treffer-Animationen kommen jetzt immer** – auch wenn die Live-Verbindung gerade fehlt, zum Beispiel nach einem Neustart des Dials oder wenn die Oberfläche in mehreren Fenstern offen ist. Bisher erschien der Treffer dann ohne Animation.
+<!-- en: **Web interface: hit animations now always appear** – even if the live connection is missing, for example after a restart of the Dial or when the interface is open in several windows. Until now the hit appeared without an animation in that case. -->
 - Weboberfläche: Nach einem Neustart des Geräts verbindet sich eine offene Seite sofort neu.
+<!-- en: Web interface: after a restart of the device, an open page reconnects right away. -->
 - Stick/Dial: drei statt zwei gleichzeitig offene Oberflächen mit Live-Verbindung.
+<!-- en: Stick/Dial: three instead of two interfaces with a live connection can be open at the same time. -->
 
 ## 0.54.6 (24.12.2026)
 - **Mac: Das nachgebildete Bluetooth-Board startet jetzt** (Fehler „Characteristics with cached values must be read-only“).
+<!-- en: **Mac: the simulated Bluetooth board now starts** (error “Characteristics with cached values must be read-only”). -->
 - Mac: „App verbunden“ wird angezeigt, und die Kennung des Boards wird beim Verbinden gesendet.
+<!-- en: Mac: “App connected” is shown, and the identifier of the board is sent when connecting. -->
 - Mac: Ist Bluetooth ausgeschaltet oder nicht erlaubt, steht das mit Lösung im Status. Sobald es bereit ist, startet DartBridge das Board von selbst.
+<!-- en: Mac: if Bluetooth is switched off or not allowed, the status says so and gives the solution. As soon as it is ready, DartBridge starts the board by itself. -->
 - Lizenz und Copyright: Rechteinhaber ist Dirk Hartmann.
+<!-- en: License and copyright: the rights holder is Dirk Hartmann. -->
 
 ## 0.54.5 (23.12.2026)
 - **DartBridge hat jetzt eine Lizenz:** kostenlos nutzbar, auch in Vereinen, Kneipen und Firmen; Weitergabe und Änderung sind nicht erlaubt. Sie steht mit den Lizenzen aller verwendeten Bibliotheken unter *System → Lizenzen*.
+<!-- en: **DartBridge now has a license:** free to use, also in clubs, pubs and companies; redistribution and modification are not allowed. You find it together with the licenses of all libraries used under *System → Licenses*. -->
 - **Stick/Dial: neue Schrift** für Zahlen und Titel auf dem Display (Space Grotesk, wie im DartBridge-Schriftzug).
+<!-- en: **Stick/Dial: new font** for numbers and titles on the display (Space Grotesk, as in the DartBridge lettering). -->
 - Für die LGPL-Bibliotheken der Firmware liegen Quelltexte und Objektdateien im Update-Repository (Ordner `lgpl`).
+<!-- en: Source code and object files for the LGPL libraries of the firmware are in the update repository (folder `lgpl`). -->
 - Das PC-Paket enthält den Quelltext der Firmware nicht mehr.
+<!-- en: The PC package no longer contains the source code of the firmware. -->
 
 ## 0.54.4 (23.12.2026)
 - **Die Board-Fotos sind entfernt**, weil DartBridge öffentlich verteilt wird und nicht für alle Fotos die Rechte vorliegen. Überall ist jetzt das gezeichnete DartBridge-Board zu sehen – in der Weboberfläche, auf Stick und Dial. Die Auswahl „Original/DartBridge“ entfällt. Alle Board-Modelle funktionieren wie bisher.
+<!-- en: **The board photos have been removed**, because DartBridge is distributed publicly and the rights are not available for all photos. The drawn DartBridge board now appears everywhere – in the web interface, on the Stick and on the Dial. The “Original/DartBridge” choice is gone. All board models work as before. -->
 
 ## 0.54.3 (23.12.2026)
 - **Bluetooth-Board, „Darts ziehen nach dem 3. Dart automatisch“: Die Miss-Meldung vom Board wird dabei ignoriert.** Der Sensor schlägt oft beim Ziehen der Darts an, das zählte dann als Wurf der nächsten Aufnahme. Der Hinweis dazu steht in der Weboberfläche (ersetzt den aus 0.54.2). „Miss“ in der Weboberfläche zählt weiterhin.
+<!-- en: **Bluetooth board, “Remove darts automatically after the 3rd dart”: the miss message from the board is ignored during this.** The sensor often triggers when you pull the darts, which then counted as a throw of the next turn. The note about this is in the web interface (replaces the one from 0.54.2). “Miss” in the web interface still counts. -->
 
 ## 0.54.2 (23.12.2026)
 - **Bluetooth-Board, „Darts ziehen nach dem 3. Dart automatisch“:** Hinweis in der Weboberfläche, dass der Miss-Sensor am Board ausgeschaltet sein muss – sonst zählt das Ziehen der Darts oft als Miss für die nächste Aufnahme.
+<!-- en: **Bluetooth board, “Remove darts automatically after the 3rd dart”:** note in the web interface that the miss sensor on the board must be switched off – otherwise pulling the darts often counts as a miss for the next turn. -->
 - Windows: neues Icon auch bei Setup und Verknüpfungen.
+<!-- en: Windows: new icon for the setup and shortcuts as well. -->
 - Linux: Auf Fedora wird Python 3.14 verwendet (mit 3.15 laufen die Bluetooth-Pakete noch nicht); Installationsskript auch auf Englisch.
+<!-- en: Linux: Python 3.14 is used on Fedora (the Bluetooth packages do not run with 3.15 yet); the install script is now also in English. -->
 
 ## 0.54.1 (23.12.2026)
 - **Die Pi-Version heißt jetzt „PC“** (Linux, Windows, Raspberry Pi) – auch im Update-Kanal (Ordner `pc/`). Installationen bis 0.54.0 auf Pi/PC finden diese Version nicht von selbst: einmal die ZIP unter *System → Update* einspielen oder neu installieren. Stick und Dial sind nicht betroffen.
+<!-- en: **The Pi version is now called “PC”** (Linux, Windows, Raspberry Pi) – also in the update channel (folder `pc/`). Installations up to 0.54.0 on Pi/PC do not find this version by themselves: install the ZIP once under *System → Update* or reinstall. The Stick and Dial are not affected. -->
 - `install-linux.sh` erkennt auch Fedora, Arch/Manjaro und openSUSE.
+<!-- en: `install-linux.sh` also recognizes Fedora, Arch/Manjaro and openSUSE. -->
 
 ## 0.54.0 (23.12.2026)
 - **Update-Kanäle Stable und Beta:** Im Update-Fenster wählt man den Kanal aus. Stable (Standard) bekommt nur freigegebene Versionen, Beta neue Versionen zum Testen. Gilt auch für die automatischen Updates auf Pi/PC.
+<!-- en: **Update channels Stable and Beta:** you choose the channel in the update window. Stable (default) only gets released versions, Beta gets new versions for testing. This also applies to automatic updates on Pi/PC. -->
 
 ## 0.53.5 (23.12.2026)
 - **Stick/Dial: Treffer vom Bluetooth-Board kommen wieder an.** Das Ausschalten der Beleuchtung (seit 0.53.3) hat den Empfang der Treffer abgeschaltet.
