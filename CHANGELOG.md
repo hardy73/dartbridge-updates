@@ -3,6 +3,9 @@
 Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Versionsnummer
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 
+## 0.58.0 (29.12.2026)
+- **PC mit Linux: Das Board gibt es jetzt auch für Android-Apps auf demselben Rechner, ganz ohne Bluetooth-Adapter.** Startest du eine Darts-App mit [DartDeck](https://github.com/hardy73/dartdeck), meldet sich DartBridge dort von selbst als passendes Board an. Danach gilt wieder deine normale Einstellung. Dein echter Bluetooth-Adapter bleibt dabei frei.
+
 ## 0.57.3 (26.12.2026)
 - **Die Anleitung öffnest du jetzt direkt in der Titelleiste** (Buchsymbol neben System). Der Knopf im System-Menü entfällt dafür.
 
