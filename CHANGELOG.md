@@ -3,6 +3,10 @@
 Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Versionsnummer
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 
+## 0.58.1 (29.12.2026)
+- **Board-Design: Die Verbindungen zwischen Zahlen und Ring sitzen jetzt genau auf dem Strich der Ziffer.** Bisher lagen sie vor allem bei 1, 4 und 7 daneben, je nach Schrift auch bei anderen. Das gilt für alle Schriften, auch fett, kursiv und als Umriss, und auch für Dial und Stick.
+- Hast du den Stil in Stylus installiert, aktualisiere ihn einmal im Feld 🎨, damit auch Autodarts die neuen Verbindungen zeigt.
+
 ## 0.58.0 (29.12.2026)
 - **PC mit Linux: Das Board gibt es jetzt auch für Android-Apps auf demselben Rechner, ganz ohne Bluetooth-Adapter.** Startest du eine Darts-App mit [DartDeck](https://github.com/hardy73/dartdeck), meldet sich DartBridge dort von selbst als passendes Board an. Danach gilt wieder deine normale Einstellung. Dein echter Bluetooth-Adapter bleibt dabei frei.
 
