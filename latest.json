@@ -1,14 +1,14 @@
 {
-  "version": "0.58.2",
+  "version": "0.58.3",
   "date": "30.12.2026",
   "changelog": "CHANGELOG.md",
   "stick": {
     "firmware": "stick/dartbridge-stick-firmware.bin",
     "firmware_size": 2079264,
-    "firmware_sha256": "1e5128a8694f0d3a575873b7c15518fa9f90bcdf2530f7c0c03a47ecf98b9117",
+    "firmware_sha256": "d7d3bc622a8c00b80013082e9aa8e9af78a7d92107ae587f1f25effb8bc9030b",
     "littlefs": "stick/dartbridge-stick-littlefs.bin",
     "littlefs_size": 10354688,
-    "littlefs_sha256": "d8a91b0152419519ad108292aaea8f7e9121a01c778525f05389d2df616c71a7",
+    "littlefs_sha256": "af76279a8a4634cf9a503ec4ada7dbcd52603770bdcb001c896d4127772f0372",
     "boot": {
       "bootloader": {
         "file": "stick/boot/bootloader.bin",
@@ -33,10 +33,10 @@
   "dial": {
     "firmware": "dial/dartbridge-dial-firmware.bin",
     "firmware_size": 2080928,
-    "firmware_sha256": "1dd91165090bed2f1dcef5a2b265dbfeac14e66b8a57793f4ba1ade68b85f53f",
+    "firmware_sha256": "1ba0afc8294ca30e5405455dd630e6f9c49c81b850b6270942c129dd6c94dc4d",
     "littlefs": "dial/dartbridge-dial-littlefs.bin",
     "littlefs_size": 10354688,
-    "littlefs_sha256": "889cc5adfd0a3d020cac082098073c0b64e97b5978a22fe194551e41adb37a48",
+    "littlefs_sha256": "fa5648d6b2d30dba6e3a70bb46b70a6206a9b5696cc2650c1ea195c18e5b58a9",
     "boot": {
       "bootloader": {
         "file": "dial/boot/bootloader.bin",
@@ -59,8 +59,8 @@
     }
   },
   "pc": {
-    "zip": "pc/dartbridge-0.58.2.zip",
-    "zip_size": 1625443,
-    "zip_sha256": "a08f03bd8315250d0c3754de5d6d849d2582ef896038fb8bcf296cc3c9b37a77"
+    "zip": "pc/dartbridge-0.58.3.zip",
+    "zip_size": 1625659,
+    "zip_sha256": "6437116c2faef19e768f8236628947b91384ec8ec527b7506bd8a3e3702f0cf7"
   }
 }

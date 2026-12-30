@@ -4,7 +4,7 @@ Die Weboberfläche von DartBridge (Stick, Dial, PC) sieht hier nach neuen Versio
 
 | Kanal | Version | Ordner |
 |---|---|---|
-| **Stable** – freigegeben (Standard) | **0.58.2** (30.12.2026) | Hauptordner, [Änderungen](CHANGELOG.md) |
+| **Stable** – freigegeben (Standard) | **0.58.3** (30.12.2026) | Hauptordner, [Änderungen](CHANGELOG.md) |
 | **Beta** – zum Testen | **0.58.3** (30.12.2026) | `beta/`, [Änderungen](beta/CHANGELOG.md) |
 
 Dateien je Kanal: `stick/` (Waveshare ESP32-S3-LCD-1.47), `dial/` (OpenNextion ONX2424G013), `pc/` (PC: Linux, Windows, Raspberry Pi).
