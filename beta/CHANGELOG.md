@@ -4,6 +4,10 @@ Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Ver
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 Nach jedem Eintrag steht seine englische Fassung in einer eigenen Zeile: `<!-- en: … -->`.
 
+## 0.58.3 (30.12.2026)
+- **Board-Design: Eine offene Seite zeigt eigene Stile jetzt auch dann sofort an, wenn sie von einem anderen Gerät oder aus [DartDeck](https://github.com/hardy73/dartdeck) kommen und du vorher noch keine hattest.** Bisher erschienen sie erst nach dem Neuladen der Seite.
+<!-- en: **Board design: an open page now shows your own styles right away, even if they come from another device or from [DartDeck](https://github.com/hardy73/dartdeck) and you had none before.** Until now they only appeared after reloading the page. -->
+
 ## 0.58.2 (30.12.2026)
 - **Die Neuigkeiten gibt es jetzt auch ganz auf Englisch.** Bisher mischte die englische Oberfläche dort beide Sprachen. Übersetzt sind alle Einträge ab Version 0.54.0, ältere stehen vollständig auf Deutsch da.
 <!-- en: **The list of changes is now fully available in English.** Until now the English interface mixed both languages there. All entries from version 0.54.0 on are translated, older ones appear completely in German. -->
