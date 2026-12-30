@@ -4,6 +4,16 @@ Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Ver
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 Nach jedem Eintrag steht seine englische Fassung in einer eigenen Zeile: `<!-- en: … -->`.
 
+## 0.59.0 (30.12.2026)
+- **Gleiches Board an Quelle und Ausgang: DartBridge reicht jetzt alles 1:1 durch, in beide Richtungen.** Hast du zum Beispiel ein GRANBOARD 3s als Quelle und spielt DartBridge für die App auch ein GRANBOARD 3s, kommen die Befehle der App jetzt am echten Board an. Damit kann die App zum Beispiel das Licht am Board steuern. Bisher hat DartBridge die Befehle nur mitgeschrieben und nichts davon weitergegeben. Es gilt für alle Board-Modelle.
+<!-- en: **Same board as source and output: DartBridge now passes everything through 1:1, in both directions.** If, for example, your source is a GRANBOARD 3s and DartBridge also plays a GRANBOARD 3s for the app, the app's commands now reach the real board. This lets the app control the board's lights, for example. Until now DartBridge only logged the commands and passed nothing on. It works for all board models. -->
+- Anzeige, API-Simulation, dartcade, Tastatur und Webhook laufen dabei weiter. „Darts gezogen“ und angetippte Würfe gehen wie bisher zusätzlich an die App. Ist das echte Board nicht verbunden, antwortet DartBridge der App selbst.
+<!-- en: The display, API simulation, dartcade, keyboard and webhook keep working. “Darts pulled” and throws you tap still go to the app as well. If the real board is not connected, DartBridge answers the app itself. -->
+- Solange eine App verbunden ist, bestimmt sie über das Licht am Board, auch wenn „Beleuchtung am Board ausschalten“ an ist.
+<!-- en: While an app is connected, it controls the board's lights, even if “Turn off the board's lights” is on. -->
+- Abschalten kannst du das unter „Quelle“ mit „Gleiches Board: alles 1:1 durchreichen“. Darunter steht, ob es gerade läuft.
+<!-- en: You can turn this off under “Source” with “Same board: pass everything through 1:1”. The line below shows whether it is currently active. -->
+
 ## 0.58.3 (30.12.2026)
 - **Board-Design: Eine offene Seite zeigt eigene Stile jetzt auch dann sofort an, wenn sie von einem anderen Gerät oder aus [DartDeck](https://github.com/hardy73/dartdeck) kommen und du vorher noch keine hattest.** Bisher erschienen sie erst nach dem Neuladen der Seite.
 <!-- en: **Board design: an open page now shows your own styles right away, even if they come from another device or from [DartDeck](https://github.com/hardy73/dartdeck) and you had none before.** Until now they only appeared after reloading the page. -->
