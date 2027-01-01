@@ -1,10 +1,10 @@
 {
-  "version": "0.60.1",
+  "version": "0.60.2",
   "date": "01.01.2027",
   "changelog": "CHANGELOG.md",
   "pc": {
-    "zip": "pc/dartbridge-0.60.1.zip",
-    "zip_size": 1634333,
-    "zip_sha256": "1308dd6578753930d9cff2c377f6351f458b9fdb8e633262644274c940610ab8"
+    "zip": "pc/dartbridge-0.60.2.zip",
+    "zip_size": 1634811,
+    "zip_sha256": "7b055f148022affc1fd3596e18c5fbdc64ec7fe22467449a0b0b6352ca97ba96"
   }
 }

@@ -4,6 +4,10 @@ Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Ver
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 Nach jedem Eintrag steht seine englische Fassung in einer eigenen Zeile: `<!-- en: … -->`.
 
+## 0.60.2 (01.01.2027, Beta – nur PC, Raspberry Pi, DartStation)
+- Behoben: In manchen WLANs wurde die Dartroom Matrix nach kurzer Zeit nicht mehr gefunden, und die Würfe kamen dort nicht an. DartBridge merkt sich jetzt ihre IP-Adresse.
+<!-- en: Fixed: in some Wi-Fi networks the Dartroom Matrix could no longer be found after a short while, and throws did not reach it. DartBridge now remembers its IP address. -->
+
 ## 0.60.1 (01.01.2027, Beta – nur PC, Raspberry Pi, DartStation)
 - **Ausgang „Dartroom Matrix“: Eine Matrix, die nicht antwortet, bremst die Würfe an deine Apps nicht mehr.** DartBridge schickt jetzt unabhängig von den anderen Ausgängen. Geht ein Dart unterwegs verloren, schickt DartBridge ihn noch einmal (dafür braucht die Matrix Firmware 0.9.3).
 <!-- en: **Output “Dartroom Matrix”: a matrix that does not respond no longer slows down the throws sent to your apps.** DartBridge now sends independently of the other outputs. If a dart gets lost on the way, DartBridge sends it again (this needs firmware 0.9.3 on the matrix). -->
