@@ -1,66 +1,10 @@
 {
-  "version": "0.59.0",
-  "date": "30.12.2026",
+  "version": "0.60.0",
+  "date": "01.01.2027",
   "changelog": "CHANGELOG.md",
-  "stick": {
-    "firmware": "stick/dartbridge-stick-firmware.bin",
-    "firmware_size": 2082112,
-    "firmware_sha256": "33191f2596ff4845c30979c31d079706bf12f4af86868bdae8c1765e88559fb1",
-    "littlefs": "stick/dartbridge-stick-littlefs.bin",
-    "littlefs_size": 10354688,
-    "littlefs_sha256": "e26cea0f20981715182ee17d5ac411ab9b2aff03b715447fc0a35dd86fcc948a",
-    "boot": {
-      "bootloader": {
-        "file": "stick/boot/bootloader.bin",
-        "address": 0,
-        "size": 20000,
-        "sha256": "f3a3b23b66f05a3ed40028db71203beb9aab9d85d72ba9190fd241b888af64ba"
-      },
-      "partitions": {
-        "file": "stick/boot/partitions.bin",
-        "address": 32768,
-        "size": 3072,
-        "sha256": "9449a7020364b6a821261c8962f7683850809e13a8cd6c31dde7fe53308126b5"
-      },
-      "boot_app0": {
-        "file": "stick/boot/boot_app0.bin",
-        "address": 57344,
-        "size": 8192,
-        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
-      }
-    }
-  },
-  "dial": {
-    "firmware": "dial/dartbridge-dial-firmware.bin",
-    "firmware_size": 2083744,
-    "firmware_sha256": "3ce145c9b4670a4973e9e965565bc432c2efe40a830d0b85adb8f2d32f47253a",
-    "littlefs": "dial/dartbridge-dial-littlefs.bin",
-    "littlefs_size": 10354688,
-    "littlefs_sha256": "eaeb75815e5a9ff259a03db14740c31eb1c4fcf59222811ca1fffa0c6b31f6f4",
-    "boot": {
-      "bootloader": {
-        "file": "dial/boot/bootloader.bin",
-        "address": 0,
-        "size": 20000,
-        "sha256": "f3a3b23b66f05a3ed40028db71203beb9aab9d85d72ba9190fd241b888af64ba"
-      },
-      "partitions": {
-        "file": "dial/boot/partitions.bin",
-        "address": 32768,
-        "size": 3072,
-        "sha256": "9449a7020364b6a821261c8962f7683850809e13a8cd6c31dde7fe53308126b5"
-      },
-      "boot_app0": {
-        "file": "dial/boot/boot_app0.bin",
-        "address": 57344,
-        "size": 8192,
-        "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
-      }
-    }
-  },
   "pc": {
-    "zip": "pc/dartbridge-0.59.0.zip",
-    "zip_size": 1630963,
-    "zip_sha256": "59b03f3bd4f06afca731e867dfaf59c840f48d691b23089ff45890dfab7be09a"
+    "zip": "pc/dartbridge-0.60.0.zip",
+    "zip_size": 1632787,
+    "zip_sha256": "d4a300dd217a9a67850f7c04e887a7c58c0cb68c6c817be96f77dac204da59f3"
   }
 }
