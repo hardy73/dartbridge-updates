@@ -4,6 +4,14 @@ Wichtige Programmänderungen – neueste zuerst. Pi und Stick haben dieselbe Ver
 (Stick mit Zusatz „-esp32“). Das Update-Fenster zeigt die Einträge zwischen installierter und neuer Version.
 Nach jedem Eintrag steht seine englische Fassung in einer eigenen Zeile: `<!-- en: … -->`.
 
+## 0.60.1 (01.01.2027, Beta – nur PC, Raspberry Pi, DartStation)
+- **Ausgang „Dartroom Matrix“: Eine Matrix, die nicht antwortet, bremst die Würfe an deine Apps nicht mehr.** DartBridge schickt jetzt unabhängig von den anderen Ausgängen. Geht ein Dart unterwegs verloren, schickt DartBridge ihn noch einmal (dafür braucht die Matrix Firmware 0.9.3).
+<!-- en: **Output “Dartroom Matrix”: a matrix that does not respond no longer slows down the throws sent to your apps.** DartBridge now sends independently of the other outputs. If a dart gets lost on the way, DartBridge sends it again (this needs firmware 0.9.3 on the matrix). -->
+- Voreingestellt ist jetzt die richtige Adresse `dartmatrix.local`. Der Status zeigt, ob die Matrix wirklich antwortet und ob ihre Firmware neu genug ist.
+<!-- en: The preset address is now the correct one, `dartmatrix.local`. The status shows whether the matrix really responds and whether its firmware is recent enough. -->
+- Behoben: Beim Ausfüllen eines Felds unter „Ausgänge“ ging die Eingabe verloren, sobald sich ein Status änderte.
+<!-- en: Fixed: while filling in a field under “Outputs”, the input was lost as soon as a status changed. -->
+
 ## 0.60.0 (01.01.2027, Beta – nur PC, Raspberry Pi, DartStation)
 - **Neuer Ausgang „Dartroom Matrix“: die LED-Anzeige zeigt Punkte und Einblendungen auch ohne Autodarts-Spiel.** DartBridge schickt jeden Dart und das Ende der Aufnahme an die Matrix, die Matrix zählt dann selbst (301/501/701 oder Cricket, 1 bis 4 Spieler, einstellbar in der App der Matrix). Läuft ein Autodarts-Spiel im Browser, hat das Vorrang. Einschalten unter „Ausgänge“, dort die Adresse der Matrix eintragen.
 <!-- en: **New output “Dartroom Matrix”: the LED display shows scores and animations even without an Autodarts game.** DartBridge sends every dart and the end of each turn to the matrix, which then keeps score itself (301/501/701 or Cricket, 1 to 4 players, set in the matrix app). A running Autodarts game in the browser takes priority. Turn it on under “Outputs” and enter the matrix address. -->
